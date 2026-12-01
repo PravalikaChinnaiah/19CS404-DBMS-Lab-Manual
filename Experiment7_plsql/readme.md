@@ -38,6 +38,7 @@ END;
 Greater number is: 80
 
 QUERY:
+
 DECLARE
     num1 NUMBER := 50;
     num2 NUMBER := 80;
@@ -49,7 +50,9 @@ BEGIN
     END IF;
 END;
 /
+
 OUTPUT:
+
 <img width="644" height="254" alt="image" src="https://github.com/user-attachments/assets/5ee9186a-99d0-4e44-9876-e24beb16c16a" />
 
 
@@ -65,6 +68,7 @@ OUTPUT:
 Sum of first 10 natural numbers is: 55
 
 QUERY:
+
 DECLARE
     n NUMBER := 10;
     sum NUMBER := 0;
@@ -78,7 +82,9 @@ BEGIN
     DBMS_OUTPUT.PUT_LINE('Sum of first ' || n || ' natural numbers is: ' || sum);
 END;
 /
+
 OUTPUT:
+
 <img width="597" height="198" alt="image" src="https://github.com/user-attachments/assets/3b1fec98-7c81-43c9-beae-4e5f88e5dad9" />
 
 
@@ -95,6 +101,7 @@ n = 7
 Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
 
 QUERY:
+
 DECLARE
     n NUMBER := 7;
     a NUMBER := 0;
@@ -116,6 +123,7 @@ END;
 /
 
 OUTPUT:
+
 <img width="477" height="245" alt="image" src="https://github.com/user-attachments/assets/1e87b70b-c97e-4029-88ef-a1aa8d4193e7" />
 
 
@@ -145,7 +153,9 @@ BEGIN
     DBMS_OUTPUT.PUT_LINE('Reversed number is: ' || rev);
 END;
 /
+
 OUTPUT:
+
 <img width="458" height="206" alt="image" src="https://github.com/user-attachments/assets/b1c1d436-824f-4911-a6b0-5be48fa0c01b" />
 
 
@@ -177,6 +187,7 @@ BEGIN
     DBMS_OUTPUT.PUT_LINE('Largest of three numbers is: ' || largest);
 END;
 /
+
 OUTPUT:
 <img width="417" height="194" alt="image" src="https://github.com/user-attachments/assets/6c5ccbd6-841a-48d9-a06c-831abdaee6fa" />
 
