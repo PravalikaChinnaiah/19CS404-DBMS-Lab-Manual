@@ -46,6 +46,7 @@ Used to retrieve records from a table.
 SELECT column1, column2 FROM table_name WHERE condition;
 ```
 **Question 1**
+
 <img width="1018" height="589" alt="image" src="https://github.com/user-attachments/assets/1ae128ad-a61c-4c4c-a9fd-243efdac3437" />
 
 SELECT Frequency, COUNT(*) AS TotalPrescriptions
@@ -53,6 +54,8 @@ FROM Prescriptions
 GROUP BY Frequency;
 
 **Output:**
+
+
 <img width="947" height="625" alt="image" src="https://github.com/user-attachments/assets/a7f02306-7994-44d0-8d4d-5fd5abd94a8a" />
 
 
@@ -76,11 +79,13 @@ GROUP BY Address;
 SELECT PatientID, COUNT(*) AS TotalAppointments
 from Appointments
 Group by PatientID;
+
 **Output:**
 
 <img width="848" height="692" alt="image" src="https://github.com/user-attachments/assets/2d0e6763-22ba-4376-90eb-3db2f8ed2551" />
 
 **Question 4**
+
 <img width="742" height="507" alt="image" src="https://github.com/user-attachments/assets/930cca4a-780f-44b1-9d13-f175e05ce725" />
 
 SELECT COUNT(*) AS employees_in_california
@@ -100,6 +105,7 @@ FROM customer
 WHERE grade IS NOT NULL;
 
 **Output:**
+
 <img width="484" height="410" alt="image" src="https://github.com/user-attachments/assets/92127b16-8425-42cb-bfc9-2e03878285de" />
 
 
@@ -124,6 +130,7 @@ FROM customer
 WHERE city='Noida';
 
 **Output:**
+
 <img width="448" height="397" alt="image" src="https://github.com/user-attachments/assets/5f50e153-8379-422d-8c69-51ace8aa72dc" />
 
 
@@ -155,6 +162,7 @@ HAVING MIN(Price)<10
 <img width="631" height="453" alt="image" src="https://github.com/user-attachments/assets/fa9a4ed0-cc79-492d-9b72-caa37a198674" />
 
 **Question 10**
+
 <img width="881" height="586" alt="image" src="https://github.com/user-attachments/assets/dde120ab-ad1e-4353-91e6-10fde3efd279" />
 
 SELECT address,AVG(salary)
@@ -163,6 +171,7 @@ GROUP BY address
 HAVING AVG(salary)<15000
 
 **Output:**
+
 <img width="679" height="629" alt="image" src="https://github.com/user-attachments/assets/5ae2d5c8-f38e-4934-b65b-4f45100db004" />
 
 
