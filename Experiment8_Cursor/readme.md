@@ -98,6 +98,7 @@ END;
 ```
 **Output:**  
 The program should display the employee details or an error message.
+
 <img width="411" height="193" alt="image" src="https://github.com/user-attachments/assets/6575eaee-6358-4c49-a18b-6176c7477b83" />
 
 ---
